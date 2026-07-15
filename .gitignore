@@ -20,3 +20,6 @@ Pozdravlyator.Api/wwwroot/uploads/*
 # OS junk
 Thumbs.db
 .DS_Store
+
+# Локальные служебные файлы Claude Code (не относятся к проекту)
+.claude/
