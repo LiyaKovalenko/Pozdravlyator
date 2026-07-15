@@ -123,12 +123,13 @@ function createPersonCard(person, options = {}) {
     actions.className = "person-actions";
 
     const editLink = document.createElement("a");
+    editLink.className = "btn edit";
     editLink.href = `edit.html?id=${person.id}`;
     editLink.textContent = "Редактировать";
     actions.appendChild(editLink);
 
     const deleteBtn = document.createElement("button");
-    deleteBtn.className = "danger";
+    deleteBtn.className = "btn delete";
     deleteBtn.textContent = "Удалить";
     deleteBtn.addEventListener("click", () => options.onDelete?.(person));
     actions.appendChild(deleteBtn);
